@@ -1,0 +1,1 @@
+Convey is free and open under [MIT-0](https://github.com/WorthingtonCloud/convey/blob/main/LICENSE). Screenshots show a demo deck about Convey itself, on Madison, a theme that ships with PowerPoint. Built and tested on macOS with PowerPoint for Mac; Windows isn't supported yet.
