@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Most problems announce themselves in a command's output, in plain words. This page collects the common ones.
 
 ## Setup

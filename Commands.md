@@ -1,5 +1,3 @@
-# Commands
-
 The assistant runs these. You never have to, but they're all here. Every command runs as
 `python3 <path-to-convey>/bin/convey …`; `convey --help` and `convey <command> --help` list every option.
 

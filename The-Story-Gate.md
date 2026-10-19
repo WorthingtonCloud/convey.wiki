@@ -1,5 +1,3 @@
-# The Story Gate
-
 Before any slide is designed, you approve what the deck argues. This is the second of the three sign-offs, and the
 one that saves the most time: changing a sentence is cheap, redesigning twelve slides is not.
 

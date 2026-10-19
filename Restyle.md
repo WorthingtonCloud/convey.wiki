@@ -1,5 +1,3 @@
-# Restyle
-
 Once a deck is approved, `convey restyle` makes the same deck on another template: a second brand, a partner's
 template, a light version of a dark one. The story stays one story; only the look changes.
 

@@ -1,5 +1,3 @@
-# The Review Studio
-
 The review studio is where you look at the deck and say what should change. It runs in your browser, on your own
 computer, and talks to the assistant through files in the deck folder.
 

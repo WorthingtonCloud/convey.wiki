@@ -1,5 +1,3 @@
-# The Checks
-
 Three automatic checks run before you see a slide, and one more after export. Each prints only what's wrong
 (`-v` prints everything), so a clean run is short.
 

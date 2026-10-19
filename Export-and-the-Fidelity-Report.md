@@ -1,5 +1,3 @@
-# Export and the Fidelity Report
-
 Export turns the approved HTML slides into a native, editable PowerPoint file on your template. Then, where
 PowerPoint is installed, it has PowerPoint draw the whole deck and grades every slide against the version you
 approved in the browser.

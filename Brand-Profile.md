@@ -1,5 +1,3 @@
-# Brand Profile
-
 A Brand Profile is what Convey knows about one company template: its colors, fonts, layouts, placeholders, logo
 and footer, plus the calls you made about anything it had to guess. It is built once per template and reused by
 every deck after that.

@@ -1,5 +1,3 @@
-# Patterns and Design
-
 A **pattern** is a kind of slide, picked by what the audience must see: one big number, a trend, a choice between
 options. A **variant** is one design of that pattern, picked by the shape of the content and the template.
 Convey ships 20 patterns and 56 designs, all drawn with the Brand Profile's colors, fonts and layouts only.

@@ -1,5 +1,3 @@
-# FAQ
-
 Straight answers, including the ones about what isn't done yet.
 
 ## Platform

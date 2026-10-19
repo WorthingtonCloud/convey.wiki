@@ -1,5 +1,3 @@
-# Getting Started
-
 ## What you need
 
 | | Needed for | Notes |

@@ -1,5 +1,3 @@
-# How It Works
-
 Convey is two things that work together. `SKILL.md` is a set of instructions your AI assistant follows. `bin/convey`
 is a set of small tools the assistant runs, written in plain Python. The assistant does the thinking and the
 writing; the tools do everything that can be measured, and refuse what fails.

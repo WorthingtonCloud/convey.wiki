@@ -1,5 +1,3 @@
-# Evidence and the Claim Ledger
-
 Every number on a slide has to answer one question: where did it come from? Convey answers it with a claim ledger,
 `evidence.json`, and a check that refuses any number the ledger can't account for.
 
