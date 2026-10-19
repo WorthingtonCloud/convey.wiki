@@ -51,7 +51,7 @@ flowchart LR
 Each pattern's folder (`patterns/<id>/pattern.md`) lists what every design needs and where its limits are, such as
 how many items fit or how long a value can be at display size.
 
-## Three of them, on a stock theme
+## Three of them, from the demo deck
 
 **steps / row**: five steps, three of them sign-offs.
 

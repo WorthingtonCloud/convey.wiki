@@ -12,7 +12,12 @@ next: convey lint my-deck-other/slides; convey look my-deck-other/slides -o ...;
 ```
 
 Every screenshot in this wiki is a restyle: the demo deck was designed and approved on one template, then
-restyled onto Madison, a theme that ships with PowerPoint.
+restyled onto the dark and the light versions of Ledger, the demo template. Both restyles passed lint and check on
+the first run, with 10 design edits carried.
+
+![The cover, dark](images/slide-01-cover-dark.png)
+
+![The same cover, light](images/slide-01-cover-light.png)
 
 ## What's shared and what's copied
 

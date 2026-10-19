@@ -75,8 +75,8 @@ slide's text in the layout's own placeholders. See [Brand Profile](Brand-Profile
 
 ### I don't have a company template. Can I still use it?
 
-Yes. Any theme that ships with PowerPoint works. The screenshots in this wiki use Madison, one of the stock Office
-themes.
+Yes. Any theme that ships with PowerPoint works, such as Madison or Berlin. The screenshots in this wiki use
+Ledger, a plain light and dark template made for these demos.
 
 ### Can it tidy up an existing deck?
 
@@ -117,7 +117,8 @@ its own company template is the next test that matters.
 
 On PowerPoint for Mac: a range of 216 slides across four template setups came back green, a fresh helper agent
 built and restyled an 18-slide deck onto two more templates with no red, and the number check refused all 8 errors
-planted in a test deck. The 12-slide demo deck in this wiki exported 11 green and 1 yellow.
+planted in a test deck. The 12-slide demo deck in this wiki exported 8 green, 3 yellow and 1 red; the red is a known chart-label gap,
+shown on [Export and the Fidelity Report](Export-and-the-Fidelity-Report).
 
 ## Still stuck?
 

@@ -8,8 +8,10 @@ convey export my-deck/slides --brand acme -o my-deck/build/deck.pptx --pdf
 
 ```
 12 slides -> deck/build/deck.pptx, speaker notes on 12
-  yellow     08-s-8-chart.html  (text sits up to 2.52 px off (takeaway))
-12 slides vs PowerPoint 16.114: 11 green, 1 yellow -> deck/build/report.html
+  yellow     05-s-5-kpi-row.html  (text sits up to 2.29 px off (caveat))
+  red        08-s-8-chart.html  (text sits up to 3.59 px off (chart labels); 2 spot(s) look different, outlined on the difference map (most of it in chart 57%, takeaway 43%))
+  yellow     09-s-9-before-after.html  (text sits up to 2.12 px off (caveat))
+12 slides vs PowerPoint 16.114: 8 green, 3 yellow, 1 red -> deck/build/report.html
 PDF (PowerPoint's own, the one graded above) -> deck/build/deck.pdf
 ```
 
@@ -54,7 +56,7 @@ from the PDFs themselves. The thresholds are the ones the project's test bench u
 | **Blocked** | Lint refused the slide | Export refuses such slides unless `--force` |
 | **Not tested** | PowerPoint isn't installed | Only the word check ran. Never reported as a pass |
 
-Every line in the report names the element it's about ("text sits up to 2.52 px off (takeaway)"), and every
+Every line in the report names the element it's about ("text sits up to 2.29 px off (caveat)"), and every
 changed pixel is attributed to the smallest element over it.
 
 ## The report
@@ -64,10 +66,17 @@ grade, its measurements, and three pictures: the browser's drawing, PowerPoint's
 
 ![The export report: summary line and the first slides, all green](images/export-report.png)
 
-A yellow, from the same deck. The takeaway panel's text sits 2.52 px lower in PowerPoint; the difference map shows
-it in red:
+A yellow, from the same deck. The small caveat line under the numbers sits 2.29 px off in PowerPoint: worth a
+look, not a visible problem.
 
-![A yellow slide in the report, with its difference map](images/export-report-yellow.png)
+![A yellow slide in the report: a caveat 2.29 px off](images/export-report-yellow.png)
+
+A red, also from the same deck, and an honest one. With this template's font, PowerPoint sets the chart's left-hand
+labels (0, 6, 12, 18) up to 3.6 px from where the browser puts them. The font measurement didn't predict that, so the
+browser version can't compensate. The slide is still correct and fully editable; the labels just sit a few pixels
+off. The report names the element ("chart labels") and outlines the spots on the difference map:
+
+![A red slide in the report: the chart's axis labels a few pixels off, outlined](images/export-report-red.png)
 
 When a slide comes back red, the assistant opens its difference map, finds the cause (the report names the
 element), fixes the slide or tells you it's a limit, and exports again. Export itself prints only the slides that

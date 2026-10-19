@@ -6,10 +6,12 @@ You give your AI assistant a spreadsheet, a report, an old deck or your notes, a
 for. Convey has the assistant build the argument first and the slides second. You get native, editable PowerPoint
 on your own template, with every number traced back to the line in the source it came from.
 
-![Twelve slides of a finished demo deck, on a stock Office theme](images/slides-contact-sheet.png)
+![Twelve slides of a finished demo deck, dark version](images/slides-contact-sheet.png)
 
-*A 12-slide demo deck about Convey itself, built with the skill on Madison, a theme that ships with PowerPoint.
-Every screenshot in this wiki comes from this one deck.*
+![The same twelve slides, light version](images/slides-contact-sheet-light.png)
+
+*A 12-slide demo deck about Convey itself, built with the skill on Ledger, a plain light and dark template made for
+these demos. The light deck is the dark one, restyled. Every screenshot in this wiki comes from these two decks.*
 
 ## Start here
 

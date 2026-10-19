@@ -16,7 +16,7 @@ the slide says whether lint and check pass on this slide.
 **Type a fix.** Click any text on the slide and type. The change goes straight into the slide and, through its
 binding, into `storyboard.json`, and lint and check run at once. It is held, undoable, until you send.
 
-![A typed fix on slide 6, held until Send, with Undo](images/studio-fix-held.png)
+![A typed fix on slide 6 of the light deck, held until Send, with Undo](images/studio-fix-held.png)
 
 **Leave a note.** Pick an object on the slide (or "This slide", or "Whole deck"), choose a quick ask if one fits
 (Move it, Bigger, Smaller, Less busy, Remove it), optionally mark a spot with a box or an arrow, and say what you
@@ -66,19 +66,20 @@ $ convey review show my-deck
 round 1, version 1: sent
 
 notes to resolve (1):
-  n-0001  S-8 › chart  ask: less busy
+  n-0001  S-8 › chart  ask: bigger
          object: 08-s-8-chart.html [data-id=chart]
-         mark: a click at 52% across, 72% down
-         "Make Berlin's 6 the bar that stands out; it's the point of this slide."
+         mark: a click at 41% across, 68% down
+         "Give the chart more of the slide; it's the evidence."
 
 start the watcher again now, in the background: convey review wait my-deck
 
-$ convey review resolve my-deck n-0001 --said "The small-difference segments now use the brand's signal color, so Berlin's 6 is the brightest thing on the chart."
+$ convey review resolve my-deck n-0001 --said "The chart now takes about two thirds of the width. To make room, the takeaway panel is narrower and its type one size smaller (panel, takeaway)."
 n-0001 resolved: the next round measures it
 
 $ convey review open my-deck
 round 2 open on version 2 (versions/v2/)
-  n-0001 resolved, measured changed: The small-difference segments now use ...
+  n-0001 resolved, measured changed: The chart now takes about two thirds of the width. ...  [box 714×433 at 64,179 → 783×433 at 64,179]
+  beyond what was asked: S-8  (outside the named objects)
 ```
 
 Every note gets an answer: resolved with what changed, `--wontdo` with why, or a question back with
@@ -92,12 +93,16 @@ lists anything changed beyond what you asked.
 
 ![Round 2: the note marked changed, the agent's answer, and Looks right / Still wrong](images/studio-round2.png)
 
+Here the chart grew from 714 to 783 px wide, measured. To make room, the assistant also narrowed the takeaway panel,
+so the studio lists slide 8 under "Changed beyond what you asked". It said so in its answer, which is what the
+studio asks for: nothing changes behind your back.
+
 ## Approve
 
 When nothing else is waiting, the studio's main button is **Approve the deck**, and it sends. Approving with fixes
 still held sends them together. This is the third sign-off.
 
-![Approving the deck with one typed fix, both waiting for the send](images/studio-approve-sheet.png)
+![Approving the deck: the last check before it goes to the assistant](images/studio-approve-sheet.png)
 
 The assistant can confirm it with `convey review status my-deck --ready`, which exits 0 only once the deck is
 approved and nothing waits. Then it [exports](Export-and-the-Fidelity-Report).

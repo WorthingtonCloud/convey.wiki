@@ -87,12 +87,16 @@ One page shows the whole profile: the flags still open, every brand color with w
 slots, the fonts, which layout each pattern uses, and every layout as PowerPoint draws it, with its placeholders
 outlined in blue.
 
-![The brand sheet for the Madison theme, top of the page](images/brand-sheet-top.png)
+![The brand sheet for the dark demo template, top of the page](images/brand-sheet-top.png)
+
+The light version of the same template, read the same way:
+
+![The brand sheet for the light demo template, top of the page](images/brand-sheet-light-top.png)
 
 <details>
 <summary>The full brand sheet (long image)</summary>
 
-![The full brand sheet for the Madison theme](images/brand-sheet.png)
+![The full brand sheet for the dark demo template](images/brand-sheet.png)
 
 </details>
 
